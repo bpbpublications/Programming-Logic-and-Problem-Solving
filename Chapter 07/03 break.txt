@@ -1,0 +1,11 @@
+BEGIN
+    I ← 1
+    WHILE I ≤ 10 DO
+        IF I = 5 THEN
+            BREAK              // Exit the loop immediately when I becomes 5
+        ENDIF
+        PRINT I
+        I ← I + 1
+    END WHILE
+    PRINT "Loop terminated"
+END

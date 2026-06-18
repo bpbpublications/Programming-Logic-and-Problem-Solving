@@ -1,0 +1,5 @@
+BEGIN
+    OPEN "message.txt" IN WRITE MODE
+    WRITE "Hello Simran!" TO FILE
+    CLOSE FILE
+END

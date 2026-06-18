@@ -1,0 +1,10 @@
+BEGIN
+    Read n
+    Sum = 0
+    i = 1
+    while (i <= n)
+        Sum = Sum + i
+        i = i + 1
+    end while
+    Print Sum
+END

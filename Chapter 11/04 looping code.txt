@@ -1,0 +1,3 @@
+WHILE condition DO
+statements
+END WHILE

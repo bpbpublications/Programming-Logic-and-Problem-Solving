@@ -1,0 +1,12 @@
+BEGIN
+    INPUT marks
+    IF marks ≥ 90 THEN
+        PRINT "Grade A" 
+    ELSE  IF marks ≥ 75 THEN
+          PRINT "Grade B"
+      ELSE  IF marks ≥ 50 THEN
+           PRINT "Grade C"
+       ELSE
+           PRINT "Fail"
+     ENDIF
+END    

@@ -1,0 +1,8 @@
+START
+    INPUT num 
+    IF num MOD 2 = 0 THEN
+        PRINT "Even Number"
+    ELSE
+        PRINT "Odd Number"
+    ENDIF
+STOP

@@ -1,0 +1,5 @@
+BEGIN
+    OPEN "message.txt" IN APPEND MODE
+    WRITE "Raj missed Simran today." TO FILE
+    CLOSE FILE
+END

@@ -1,0 +1,5 @@
+START
+    INPUT A, B
+    SUM ← A + B
+    DISPLAY SUM
+END

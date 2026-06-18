@@ -1,0 +1,5 @@
+IF condition THEN
+statements
+ELSE
+statements
+ENDIF

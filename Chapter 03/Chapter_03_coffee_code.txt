@@ -1,0 +1,9 @@
+START
+    INPUT coffee_powder, milk, sugar
+    IF water_is_hot THEN
+        MIX coffee_powder + water + milk + sugar
+        DISPLAY "Here’s your coffee "
+    ELSE
+        DISPLAY "Boil the water first!"
+    ENDIF
+END

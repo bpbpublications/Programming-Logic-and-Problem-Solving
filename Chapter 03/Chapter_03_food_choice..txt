@@ -1,0 +1,8 @@
+BEGIN
+    INPUT wallet
+    IF wallet ≥ 500 THEN
+        PRINT "Pizza Time!"
+    ELSE
+        PRINT "Maggi again!"
+    ENDIF
+END

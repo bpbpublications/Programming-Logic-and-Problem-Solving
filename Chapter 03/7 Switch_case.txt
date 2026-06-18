@@ -1,0 +1,29 @@
+BEGIN
+    INPUT A, B
+    PRINT "Menu:"
+    PRINT "1 → Addition"
+    PRINT "2 → Subtraction"
+    PRINT "3 → Multiplication"
+    PRINT "4 → Division"
+    INPUT choice
+    SWITCH (choice)
+        CASE 1:
+            SUM ← A + B
+            PRINT "Sum =", SUM
+            BREAK
+        CASE 2:
+            DIFF ← A – B
+            PRINT "Difference =", DIFF
+            BREAK
+        CASE 3:
+            PROD ← A * B
+            PRINT "Product =", PROD
+            BREAK
+        CASE 4:
+            QUOT ← A / B
+            PRINT "Quotient =", QUOT
+            BREAK
+        DEFAULT:
+            PRINT "Invalid Choice"
+    ENDSWITCH
+END

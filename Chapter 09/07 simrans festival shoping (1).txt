@@ -1,0 +1,29 @@
+BEGIN
+    DECLARE orders[10]
+    count_high ← 0
+    count_low ← 0
+    I ← 0
+    WHILE I < 10 DO
+        INPUT orders[I]
+        I ← I + 1
+    END WHILE
+    I ← 0
+    PRINT "Displaying all orders:"
+    WHILE I < 10 DO
+        PRINT "Order", I + 1, "Amount =", orders[I]
+        I ← I + 1
+    END WHILE
+    I ← 0
+    WHILE I < 10 DO
+        IF orders[I] > 1000 THEN
+            count_high ← count_high + 1
+        ELSE
+            IF orders[I] < 500 THEN
+                count_low ← count_low + 1
+            ENDIF
+        ENDIF
+        I ← I + 1
+    END WHILE
+    PRINT "Orders above ₹1000 =", count_high
+    PRINT "Orders below ₹500 =", count_low
+END

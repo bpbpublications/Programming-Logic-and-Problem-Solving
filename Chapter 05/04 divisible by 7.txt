@@ -1,0 +1,10 @@
+BEGIN
+   I ← 1
+   WHILE I <= 100 DO
+      R ← I % 7
+      IF R == 0 THEN
+         PRINT I
+      ENDIF
+      I ← I + 1
+   ENDWHILE
+END

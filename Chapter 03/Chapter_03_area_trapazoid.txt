@@ -1,0 +1,7 @@
+START
+    DISPLAY "Program to calculate area of a 
+              trapezoid"
+    INPUT a, b, h
+    AREA ← (a + b) * h / 2
+    DISPLAY "Area of trapezoid = ", AREA
+END

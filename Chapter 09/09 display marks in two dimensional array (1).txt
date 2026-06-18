@@ -1,0 +1,6 @@
+FOR I ← 0 TO 2 DO
+    FOR J ← 0 TO 3 DO
+        PRINT marks[I][J]
+    END FOR
+    PRINT NEWLINE
+END FOR

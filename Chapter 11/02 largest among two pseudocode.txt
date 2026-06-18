@@ -1,0 +1,9 @@
+BEGIN
+INPUT A
+INPUT B
+IF A > B THEN  
+    PRINT A  
+ELSE  
+    PRINT B  
+ENDIF  
+END

@@ -1,0 +1,57 @@
+MODULE MAIN
+BEGIN
+    PRINT "Enter your choice:"
+    PRINT "1. Addition"
+    PRINT "2. Subtraction"
+    PRINT "3. Multiplication"
+    PRINT "4. Division"
+   
+    INPUT choice
+    IF choice = 1 THEN
+        CALL Add()
+    ELSE IF choice = 2 THEN
+        CALL Subtract()
+    ELSE IF choice = 3 THEN
+        CALL Multiply()
+    ELSE IF choice = 4 THEN
+        CALL Divide()
+    ELSE
+        PRINT "Invalid choice."
+    ENDIF
+END
+MODULE Add
+BEGIN
+    PRINT "Enter two numbers: "
+    INPUT a, b
+    result ← a + b
+    PRINT "Addition Result = ", result
+    RETURN
+END
+MODULE Subtract
+BEGIN
+    PRINT "Enter two numbers: "
+    INPUT a, b
+    result ← a - b
+    PRINT "Subtraction Result = ", result
+    RETURN
+END
+MODULE Multiply
+BEGIN
+    PRINT "Enter two numbers: "
+    INPUT a, b
+    result ← a * b
+    PRINT "Multiplication Result = ", result
+    RETURN
+END
+MODULE Divide
+BEGIN
+    PRINT "Enter two numbers: "
+    INPUT a, b
+    IF b ≠ 0 THEN
+        result ← a / b
+        PRINT "Division Result = ", result
+    ELSE
+        PRINT "Error: Division by zero not allowed."
+    ENDIF
+    RETURN
+END

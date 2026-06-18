@@ -1,0 +1,17 @@
+BEGIN
+    DECLARE marks[5]
+    DECLARE total, average, percentage, max_marks
+    total ← 0
+    max_marks ← 500
+    marks[0] ← 85
+    marks[1] ← 90
+    marks[2] ← 78
+    marks[3] ← 88
+    marks[4] ← 92
+    total ← marks[0] + marks[1] + marks[2] + marks[3] + marks[4]
+    average ← total / 5
+    percentage ← (total / max_marks) × 100
+    PRINT "Total Marks = ", total
+    PRINT "Average Marks = ", average
+    PRINT "Percentage = ", percentage, "%"
+END

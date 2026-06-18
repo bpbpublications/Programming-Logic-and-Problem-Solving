@@ -1,0 +1,7 @@
+BEGIN
+    Counter ← 1
+    WHILE NOT (Counter > 10) DO
+        PRINT Counter
+        Counter ← Counter + 1
+    END WHILE
+END

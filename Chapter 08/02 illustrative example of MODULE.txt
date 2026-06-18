@@ -1,0 +1,18 @@
+MODULE MAIN
+BEGIN
+    PRINT "You are on River Ganga."
+    CALL Dubai()
+    PRINT "You are again on River Ganga from Burj Khalifa."
+    CALL France()
+    PRINT "You are again on River Ganga from Eiffel Tower."
+END MODULE
+MODULE Dubai
+BEGIN
+    PRINT "You are at the top of Burj Khalifa."
+    RETURN TO MAIN
+END MODULE
+MODULE France
+BEGIN
+    PRINT "You are at the top of Eiffel Tower."
+    RETURN TO MAIN
+END MODULE

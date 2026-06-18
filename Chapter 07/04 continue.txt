@@ -1,0 +1,9 @@
+BEGIN
+    FOR I ← 1 TO 10 DO
+        IF I = 5 THEN
+            CONTINUE          // Skip the current iteration when I is 5
+        END IF
+        PRINT I
+    END FOR
+    PRINT "Loop completed"
+END

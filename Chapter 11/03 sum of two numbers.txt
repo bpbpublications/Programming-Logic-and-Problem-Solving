@@ -1,0 +1,6 @@
+BEGIN
+INPUT A
+INPUT B
+S ← A + B
+PRINT S
+END

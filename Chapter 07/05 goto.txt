@@ -1,0 +1,13 @@
+BEGIN
+    I ← 1
+    WHILE I ≤ 10 DO
+        IF I = 5 THEN
+            PRINT "Loop terminated using GOTO"
+            GOTO END_LOOP
+        ENDIF
+        PRINT I
+        I ← I + 1
+    END WHILE
+END_LOOP:
+    PRINT "Program continues after loop"
+END

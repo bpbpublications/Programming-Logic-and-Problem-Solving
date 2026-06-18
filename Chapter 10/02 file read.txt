@@ -1,0 +1,6 @@
+BEGIN
+    OPEN "message.txt" IN READ MODE
+    READ DATA FROM FILE
+    PRINT DATA
+    CLOSE FILE
+END

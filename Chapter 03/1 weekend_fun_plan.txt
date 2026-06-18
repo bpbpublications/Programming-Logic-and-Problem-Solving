@@ -1,0 +1,17 @@
+BEGIN
+    INPUT day, wallet, weather
+    IF day = "Sunday" THEN
+        IF wallet ≥ 500 THEN
+            PRINT "Go for Movie"
+        ELSE
+            PRINT "Play Football"
+        ENDIF
+    ELSE
+        IF weather = "Rainy" THEN
+            PRINT "Stay Home & Watch Netflix"
+        ELSE
+            PRINT "Go to College"
+        ENDIF
+    ENDIF
+
+END

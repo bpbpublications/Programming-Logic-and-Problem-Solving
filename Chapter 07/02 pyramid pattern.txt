@@ -1,0 +1,12 @@
+BEGIN
+    I ← 1
+    WHILE I ≤ 4 DO            // Outer loop controls rows
+        J ← 1
+        WHILE J ≤ I DO        // Inner loop prints stars for each row
+            PRINT "* "
+            J ← J + 1
+        END WHILE
+        PRINT newline         // Move to next row
+        I ← I + 1
+    END WHILE
+END

@@ -1,0 +1,7 @@
+BEGIN
+    DECLARE marks[5]
+    FOR I ← 0 TO 4 DO
+        INPUT marks[I]
+    END FOR
+    PRINT "Marks entered successfully!"
+END

@@ -1,0 +1,16 @@
+BEGIN
+    INPUT A, B, C
+    IF A > B THEN
+        IF A > C THEN
+            PRINT "A is the greatest"
+        ELSE
+            PRINT "C is the greatest"
+        ENDIF
+    ELSE
+        IF B > C THEN
+            PRINT "B is the greatest"
+        ELSE
+            PRINT "C is the greatest"
+        ENDIF
+    ENDIF
+END

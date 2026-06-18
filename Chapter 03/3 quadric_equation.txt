@@ -1,0 +1,14 @@
+BEGIN
+    INPUT a, b, c
+    COMPUTE D ← b² – 4 * a * c
+    IF D > 0 THEN
+        COMPUTE x1 ← (–b + √D) / (2 * a)
+        COMPUTE x2 ← (–b – √D) / (2 * a)
+        PRINT "Two real and distinct roots:", x1, x2
+    ELSE IF D = 0 THEN
+        COMPUTE x ← –b / (2 * a)
+        PRINT "One real and equal root:", x
+    ELSE
+        PRINT "Roots are imaginary"
+    ENDIF
+END

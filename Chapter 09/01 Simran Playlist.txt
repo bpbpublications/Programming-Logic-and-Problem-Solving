@@ -1,0 +1,6 @@
+DECLARE songs[5] AS STRING
+SET songs[0] ← "Pushpa Theme"
+SET songs[1] ← "Srivalli"
+SET songs[2] ← "Varaha Roopam"
+SET songs[3] ← "Kesariya"
+SET songs[4] ← "Apna Bana Le"

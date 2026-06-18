@@ -1,0 +1,9 @@
+BEGIN
+    marks1 ← 85
+    marks2 ← 90
+    marks3 ← 78
+    marks4 ← 88
+    marks5 ← 92
+    PRINT "Simran's Marks:"
+    PRINT marks1, marks2, marks3, marks4, marks5
+END

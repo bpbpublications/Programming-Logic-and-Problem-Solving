@@ -1,0 +1,15 @@
+BEGIN
+    INPUT year
+    IF (year % 400 = 0) THEN
+        PRINT "Leap Year"
+    ELSE IF (year % 4 = 0) THEN
+           IF (year % 100 != 0) THEN
+               PRINT "Leap Year"
+           ELSE
+             PRINT "Not a Leap Year"
+           ENDIF
+         ELSE
+             PRINT "Not a Leap Year"
+         ENDIF
+    ENDIF
+END

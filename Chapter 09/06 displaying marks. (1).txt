@@ -1,0 +1,3 @@
+FOR I ← 0 TO 4 DO
+    PRINT "Mark of Subject", I + 1, "=", marks[I]
+END FOR

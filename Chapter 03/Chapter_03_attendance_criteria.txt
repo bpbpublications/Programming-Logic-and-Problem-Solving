@@ -1,0 +1,6 @@
+START
+    INPUT attendance
+    IF attendance >= 75 THEN
+        DISPLAY "Allowed in Exam"
+    ENDIF
+END

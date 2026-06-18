@@ -1,0 +1,8 @@
+BEGIN
+    FOR I ← 1 TO 4            // Outer loop controls rows
+        FOR J ← 1 TO 4        // Inner loop controls columns
+            PRINT "* "        // Print star and stay on the same line
+        END FOR
+        PRINT newline         // Move to the next row after inner loop finishes
+    END FOR
+END
